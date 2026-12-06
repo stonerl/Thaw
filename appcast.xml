@@ -37,12 +37,9 @@
 <li><strong>A trigger no longer leaves the pointer at the top right of the screen</strong> when it shows an item for the app in front.</li>
 <li><strong>No screen recording dot over full-screen apps.</strong> Thaw stops capturing the menu bar while a full-screen app covers it.</li>
 <li><strong>Importing a profile no longer takes its Space or display</strong> from the profile that already uses it.</li>
-</ul>]]></description>
-            <enclosure url="https://github.com/thaw-app/updates/releases/download/2.2.0-beta.2/Thaw_2.2.0-beta.2.zip" length="15441387" type="application/octet-stream" sparkle:edSignature="61S74bZj457JobUakCGGZvJxjofC5iNP5BMH0lOArWocJ6sDlUc8GtNnQYR7JsOjiY1kyISoHQU5yOJYr21QDA=="/>
+</ul>]]></description><enclosure url="https://github.com/thaw-app/updates/releases/download/2.2.0-beta.2/Thaw_2.2.0-beta.2.zip" length="15441387" type="application/octet-stream" sparkle:edSignature="61S74bZj457JobUakCGGZvJxjofC5iNP5BMH0lOArWocJ6sDlUc8GtNnQYR7JsOjiY1kyISoHQU5yOJYr21QDA=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/thaw-app/updates/releases/download/2.2.0-beta.2/Thaw65-64.delta" sparkle:deltaFrom="64" length="1512338" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="XazOqlCZ1opElOJNmqZu6O32PWdAnQJG63ZpcShLCSYKCPxTAU+MlHOSc4jRvIeXfdAZEuzpuhfccLySRJJwAg=="/>
-                <enclosure url="https://github.com/thaw-app/updates/releases/download/2.2.0-beta.2/Thaw65-62.delta" sparkle:deltaFrom="62" length="3914626" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="O2MSqvm7iCD5DkikKHSz+OXlqVRF9xmj4qakH2BxyjNBlsoHTJzfrhmfk1ZPVFClwVQwFYijBnzTVF7FjIaeDg=="/>
-                <enclosure url="https://github.com/thaw-app/updates/releases/download/2.2.0-beta.2/Thaw65-61.delta" sparkle:deltaFrom="61" length="4291682" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="j+6Bt386fX+lpLuJZ36FFvV2YJZdEjoPj1nkjVKnYPRaUlJ/ojyPVhlCq0XZ7Of6XRzOM5eX+8GzjJj6fhEJAg=="/>
+                <enclosure url="https://github.com/thaw-app/updates/releases/download/2.2.0-rc/Thaw65-64.delta" sparkle:deltaFrom="64" length="1512338" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="XazOqlCZ1opElOJNmqZu6O32PWdAnQJG63ZpcShLCSYKCPxTAU+MlHOSc4jRvIeXfdAZEuzpuhfccLySRJJwAg=="/>
             </sparkle:deltas>
         </item>
         <item>
