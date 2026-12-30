@@ -9,7 +9,32 @@
         
         
         
-        
+        <item>
+            <title>2.2.0-rc.2</title>
+            <pubDate>Wed, 30 Dec 2026 05:02:39 +0000</pubDate>
+            <link>https://github.com/thaw-app/Thaw/releases/tag/2.2.0-rc.2</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>67</sparkle:version>
+            <sparkle:shortVersionString>2.2.0-rc.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:maximumSystemVersion>26.99</sparkle:maximumSystemVersion>
+            <description><![CDATA[<p><strong>macOS 15 and 26 · Build 67</strong></p>
+<p>The second release candidate for 2.2.0, with seven fixes and updated translations. Your settings carry over.</p>
+<h3>Fixed</h3>
+<ul>
+<li><strong>Double-clicking empty menu bar space shows Always Hidden items while Hidden ones are already open,</strong> instead of closing them and bringing the app's menus back.</li>
+<li><strong>Thaw no longer takes the pointer to move the Clock</strong> when it mistakes it for another app's item, which always ended with a message that the app took too long.</li>
+<li><strong>Clicking a hidden item in the Thaw Bar opens its menu again on macOS 15,</strong> instead of only placing the item in the menu bar. Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/konser80/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/konser80">@konser80</a> in <a href="https://github.com/thaw-app/Thaw/issues/1938" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1938/hovercard">#1938</a>.</li>
+<li><strong>Thaw waits for an app to finish going full screen before it captures the menu bar.</strong> Capturing during the change could light the screen recording dot. Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/AaronKelley/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/AaronKelley">@AaronKelley</a> in <a href="https://github.com/thaw-app/Thaw/issues/1338" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1338/hovercard">#1338</a>.</li>
+<li><strong>Icons keep updating after macOS leaves a screen capture unanswered,</strong> instead of staying as they were until you restart Thaw.</li>
+<li><strong>An app that opens while a Shortcut runs goes to its own section again,</strong> instead of staying among the visible items. macOS shows a temporary icon for the Shortcut and sends moved items back, so Thaw now waits until it is gone.</li>
+<li><strong>Menus open under their icons again after a display turns off and on.</strong> On macOS 26, apps could keep an old position and open their menus far to the left or right.</li>
+</ul>]]></description>
+            <enclosure url="https://github.com/thaw-app/updates/releases/download/2.2.0-rc.2/Thaw_2.2.0-rc.2.zip" length="15638639" type="application/octet-stream" sparkle:edSignature="yfiMLYF1wpqsYwi561OKPMPxJ9ZWVz9j7Zqa/iK8wfThO86/BGas+rNTxHcst0dVCgL68U2X+l/SorHiA3rOCQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/thaw-app/updates/releases/download/2.2.0-rc.2/Thaw67-65.delta" sparkle:deltaFrom="65" length="2321730" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="IzCp4PrxpsNJqea8WiNA7rsrOG5qdvJqfnCp+j49a466F6h2EEYOq+tJCUmvXbxV2uiHjLoLGsdk9pff51HYCg=="/>
+            </sparkle:deltas>
+        </item>
         <item>
             <title>2.2.0-beta.2</title>
             <pubDate>Fri, 06 Nov 2026 11:27:32 +0000</pubDate>
