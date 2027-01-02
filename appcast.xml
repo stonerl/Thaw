@@ -10,6 +10,30 @@
         
         
         <item>
+            <title>2.2.0-rc.3</title>
+            <pubDate>Sat, 02 Jan 2027 12:44:48 +0000</pubDate>
+            <link>https://github.com/thaw-app/Thaw/releases/tag/2.2.0-rc.3</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>68</sparkle:version>
+            <sparkle:shortVersionString>2.2.0-rc.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:maximumSystemVersion>26.99</sparkle:maximumSystemVersion>
+            <description><![CDATA[<p><strong>macOS 15 and 26 · Build 68</strong></p>
+<p>The third release candidate for 2.2.0, with five fixes. Your settings carry over.</p>
+<h3>Fixed</h3>
+<ul>
+<li><strong>Opening or quitting an app no longer lights the screen recording dot</strong> when Thaw isn't showing any menu bar item pictures. Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/AaronKelley/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/AaronKelley">@AaronKelley</a> in <a href="https://github.com/thaw-app/Thaw/issues/1338" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1338/hovercard">#1338</a>.</li>
+<li><strong>Thaw no longer closes the menu of a hidden item it just showed</strong> by moving the item back while its menu is open. Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/konser80/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/konser80">@konser80</a> in <a href="https://github.com/thaw-app/Thaw/issues/1938" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1938/hovercard">#1938</a>.</li>
+<li><strong>Thaw no longer keeps copies of menu bar icons in memory</strong> after the menu bar dims on macOS 26, such as when you move the pointer to another Mac with Universal Control. Reported and fixed by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/iwayen/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/iwayen">@iwayen</a> in <a href="https://github.com/thaw-app/Thaw/issues/2135" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/2135/hovercard">#2135</a>.</li>
+<li><strong>A double-click shows Always Hidden items again over an app with long menus</strong> when Thaw was started with its icon hidden. The app's menus came back right away and took the space the items needed. Fixed by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/aik099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/aik099">@aik099</a> in <a href="https://github.com/thaw-app/Thaw/pull/2152" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/2152/hovercard">#2152</a>.</li>
+<li><strong>Thaw recognizes and captures menu bar items on Macs started with the <code class="notranslate">amfi_get_out_of_my_way</code> boot argument,</strong> instead of warning that it can't move them. Fixed by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/senhor/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/senhor">@senhor</a> in <a href="https://github.com/thaw-app/Thaw/pull/2151" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/2151/hovercard">#2151</a>.</li>
+</ul>]]></description>
+            <enclosure url="https://github.com/thaw-app/updates/releases/download/2.2.0-rc.3/Thaw_2.2.0-rc.3.zip" length="15669899" type="application/octet-stream" sparkle:edSignature="MMK5Iolb8/kOBnPNjpE8JnSF2+eylT8Yef99XVmTQDHt9z1OEKEJyFiKPQ8VdzyXakC3kuyeJwNgUBs3YpYFBw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/thaw-app/updates/releases/download/2.2.0-rc.3/Thaw68-67.delta" sparkle:deltaFrom="67" length="1535570" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="FPRoV1PdgaEdulTt1qcXusrjZpYRVAK0KtdQqy9RD9jCQeG6qrRLzWzmYvp0FIuLe+jVPevjOkZVa7rgQYHIDQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>2.2.0-rc.2</title>
             <pubDate>Wed, 30 Dec 2026 05:02:39 +0000</pubDate>
             <link>https://github.com/thaw-app/Thaw/releases/tag/2.2.0-rc.2</link>
@@ -29,8 +53,7 @@
 <li><strong>Icons keep updating after macOS leaves a screen capture unanswered,</strong> instead of staying as they were until you restart Thaw.</li>
 <li><strong>An app that opens while a Shortcut runs goes to its own section again,</strong> instead of staying among the visible items. macOS shows a temporary icon for the Shortcut and sends moved items back, so Thaw now waits until it is gone.</li>
 <li><strong>Menus open under their icons again after a display turns off and on.</strong> On macOS 26, apps could keep an old position and open their menus far to the left or right.</li>
-</ul>]]></description>
-            <enclosure url="https://github.com/thaw-app/updates/releases/download/2.2.0-rc.2/Thaw_2.2.0-rc.2.zip" length="15638639" type="application/octet-stream" sparkle:edSignature="yfiMLYF1wpqsYwi561OKPMPxJ9ZWVz9j7Zqa/iK8wfThO86/BGas+rNTxHcst0dVCgL68U2X+l/SorHiA3rOCQ=="/>
+</ul>]]></description><enclosure url="https://github.com/thaw-app/updates/releases/download/2.2.0-rc.2/Thaw_2.2.0-rc.2.zip" length="15638639" type="application/octet-stream" sparkle:edSignature="yfiMLYF1wpqsYwi561OKPMPxJ9ZWVz9j7Zqa/iK8wfThO86/BGas+rNTxHcst0dVCgL68U2X+l/SorHiA3rOCQ=="/>
             <sparkle:deltas>
                 <enclosure url="https://github.com/thaw-app/updates/releases/download/2.2.0-rc.2/Thaw67-65.delta" sparkle:deltaFrom="65" length="2321730" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="IzCp4PrxpsNJqea8WiNA7rsrOG5qdvJqfnCp+j49a466F6h2EEYOq+tJCUmvXbxV2uiHjLoLGsdk9pff51HYCg=="/>
             </sparkle:deltas>
@@ -62,7 +85,8 @@
 <li><strong>A trigger no longer leaves the pointer at the top right of the screen</strong> when it shows an item for the app in front.</li>
 <li><strong>No screen recording dot over full-screen apps.</strong> Thaw stops capturing the menu bar while a full-screen app covers it.</li>
 <li><strong>Importing a profile no longer takes its Space or display</strong> from the profile that already uses it.</li>
-</ul>]]></description><enclosure url="https://github.com/thaw-app/updates/releases/download/2.2.0-beta.2/Thaw_2.2.0-beta.2.zip" length="15441387" type="application/octet-stream" sparkle:edSignature="61S74bZj457JobUakCGGZvJxjofC5iNP5BMH0lOArWocJ6sDlUc8GtNnQYR7JsOjiY1kyISoHQU5yOJYr21QDA=="/>
+</ul>]]></description>
+            <enclosure url="https://github.com/thaw-app/updates/releases/download/2.2.0-beta.2/Thaw_2.2.0-beta.2.zip" length="15441387" type="application/octet-stream" sparkle:edSignature="61S74bZj457JobUakCGGZvJxjofC5iNP5BMH0lOArWocJ6sDlUc8GtNnQYR7JsOjiY1kyISoHQU5yOJYr21QDA=="/>
             <sparkle:deltas>
                 <enclosure url="https://github.com/thaw-app/updates/releases/download/2.2.0-rc/Thaw65-64.delta" sparkle:deltaFrom="64" length="1512338" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="XazOqlCZ1opElOJNmqZu6O32PWdAnQJG63ZpcShLCSYKCPxTAU+MlHOSc4jRvIeXfdAZEuzpuhfccLySRJJwAg=="/>
             </sparkle:deltas>
